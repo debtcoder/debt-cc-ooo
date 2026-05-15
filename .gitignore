@@ -1,0 +1,38 @@
+.# --- OS Files ---
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+*.tmp
+
+# --- IDE (VS Code) ---
+.vscode/
+!.vscode/extensions.json
+*.code-workspace
+
+# --- Docker ---
+.docker/
+# Ignore local data volumes
+data/
+db_data/
+
+# --- Environment / Secrets ---
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets.json
+
+# --- Build & Dependencies ---
+node_modules/
+build/
+dist/
+bin/
+obj/
+__pycache__/
+*.pyc
+.venv/
+# --- Backup Files ---
+*.bak
+*.orig
