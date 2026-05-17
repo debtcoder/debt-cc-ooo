@@ -36,3 +36,4 @@ __pycache__/
 # --- Backup Files ---
 *.bak
 *.orig
+00-incoming/
